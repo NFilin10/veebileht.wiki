@@ -1,0 +1,1 @@
+Meie veebileht tutvustab ajaloolisi fotosid erinevatest valdkondadest. Tegemist on kuulsate ja legendaarsete piltidega, mis on jäädvustatud läbi aegade. Meie eesmärk oli luua veebimuuseum, kus saab erinevate kategooriate pilte avada ja veidi nende kohta lugeda.
